@@ -127,9 +127,9 @@ export default function App() {
       <aside className="sidebar">
         <div className="sidebar-header">
           <div className="logo">
-            <div className="logo-icon">🔍</div>
+            <div className="logo-icon">🧵</div>
             <span>
-              Re<span className="logo-text-highlight">Search</span>
+              True<span className="logo-text-highlight">Thread</span>
             </span>
           </div>
           <div

@@ -40,9 +40,9 @@ export default function AuthGate({ onAuth }) {
     <div className="auth-container">
       <div className="glass-card auth-card animate-fade-in">
         <div className="logo" style={{ justifyContent: 'center', marginBottom: 24 }}>
-          <div className="logo-icon">🔍</div>
+          <div className="logo-icon">🧵</div>
           <span>
-            Re<span className="logo-text-highlight">Search</span>
+            True<span className="logo-text-highlight">Thread</span>
           </span>
         </div>
 
